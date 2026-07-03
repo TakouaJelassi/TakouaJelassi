@@ -4,7 +4,7 @@
 
 I have been building software professionally since 2019, starting with a billing system (C#, Windows Forms, SQL) that has been running in production ever since. Since 2023 my focus is modern web development — Angular on the frontend, Django REST Framework on the backend.
 
-Before software, I studied industrial microbiology (B.Sc.) and worked in labs, including the Institut Pasteur de Tunis. I understand lab and pharma workflows from first-hand experience — a useful combination for software in the life-science domain.
+Before software, I studied industrial microbiology (B.Sc.) and completed lab internships, including one at the Institut Pasteur de Tunis. I know lab and pharma workflows from first-hand experience — a useful combination for software in the life-science domain.
 
 ## 🚀 Featured Projects
 
